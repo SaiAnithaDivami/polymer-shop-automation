@@ -1,0 +1,23 @@
+{
+  "name": "polymer-shop-automation",
+  "version": "1.0.0",
+  "description": "Industry-standard Playwright + TypeScript test automation suite for the Polymer Shop demo e-commerce application using the Page Object Model pattern.",
+  "author": "Senior QA Automation Engineer",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:sanity": "playwright test --grep @sanity",
+    "test:regression": "playwright test --grep @regression",
+    "test:headed": "SLOWMO=800 playwright test --headed --workers=1",
+    "test:slow": "SLOWMO=1200 playwright test --headed --workers=1",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report test-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.45.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0"
+  }
+}
